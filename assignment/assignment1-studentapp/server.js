@@ -6,7 +6,7 @@ const app = express();
 app.use(express.urlencoded({ extended: true }));
 app.use(express.static('public'));
 
-mongoose.connect('mongodb://127.0.0.1:27017/StudentDB')
+mongoose.connect(process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/StudentDB')
   .then(() => console.log('MongoDB Connected'))
   .catch(err => console.log(err));
 
