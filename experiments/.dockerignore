@@ -1,0 +1,15 @@
+node_modules
+npm-debug.log
+*.log
+.env
+.git
+exp01-events
+exp02-fs-crud
+exp03-http-server
+exp04-graphql
+exp05-routes
+exp06-static-pages
+exp07-mongo-setup
+exp08-students-crud
+exp11-docker
+exp12-sms
