@@ -20,6 +20,19 @@ npm install express               # assignment 4
 
 Assignments 1 and 2 need MongoDB running on `127.0.0.1:27017`.
 
-Assignment 4 needs the PDF files (`FSD-Node.pdf`, `React-Notes.pdf`, `JavaScript-Notes.pdf`) placed in its `files/` folder. The React part in `client/` is only `App.jsx`. Create a React app (for example with Vite) and use that file.
+Assignment 4 needs the PDF files (`FSD-Node.pdf`, `React-Notes.pdf`, `JavaScript-Notes.pdf`) placed in its `files/` folder. The PDFs are not in the repo.
+
+Run the assignment 4 React client:
+
+```bash
+cd assignment4-notes-portal
+npm install
+npm --prefix client install
+npm --prefix client run dev
+```
+
+Start the Express server (`node server.js`) in a second terminal. Assignments 1 and 2 accept a `MONGO_URI` environment variable to use another database.
+
+**Windows note:** if `npm install` fails with `ENOENT` or long-path errors, the project folder path is too long. Clone the repo to a short path, such as `C:\fsd`.
 
 Assignment 5 (the final MERN project with deployment) is not in this folder.
