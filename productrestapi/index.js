@@ -60,6 +60,10 @@ app.delete("/api/products/:id", (req, res) => {
 
   const id = parseInt(req.params.id);
 
+  if (!products.some((product) => product.id === id)) {
+    return res.status(404).json({ message: "Product not found" });
+  }
+
   products = products.filter((product) => product.id !== id);
 
   fs.writeFileSync(DATA_FILE, JSON.stringify(products, null, 2));
