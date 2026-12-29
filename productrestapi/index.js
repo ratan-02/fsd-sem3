@@ -28,6 +28,12 @@ app.get("/api/products", (req, res) => {
 });
 
 app.post("/api/products", (req, res) => {
+  const { name, price, category } = req.body;
+
+  if (!name || price === undefined || price === "" || !category) {
+    return res.status(400).json({ message: "name, price and category are required" });
+  }
+
   const data = fs.readFileSync(DATA_FILE, "utf-8");
 
   const products = JSON.parse(data);
