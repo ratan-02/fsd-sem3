@@ -2,7 +2,7 @@
 
 A task list app built with the MERN stack: MongoDB, Express, React and Node.js.
 
-**Live URL:** _add your deployed link here after deployment_
+**Live URL:** https://fsd-assignment5-mern.onrender.com
 
 **Repository:** https://github.com/ratan-02/fsd-assignment5-mern
 
