@@ -16,7 +16,10 @@ experiments/           Lab experiments 1 to 12, one folder each
   exp07-mongo-setup/         Create studentDB and students collection
   exp08-students-crud/       Insert, find, $set update, delete
   exp09-students-api/        Students REST API with MongoDB
-experiments/package.json   Shared dependencies for the experiments
+  exp11-docker/              Dockerfile for the exp 9 API
+  exp12-sms/                 Student Management System: React + Express + MongoDB, Docker, Render
+experiments/package.json   Shared dependencies for exp 1 to 9 and 11
+experiments/.dockerignore  Build context rules for exp 11
 ```
 
 ## Setup
