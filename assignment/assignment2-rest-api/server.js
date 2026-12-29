@@ -4,7 +4,7 @@ const mongoose = require('mongoose');
 const app = express();
 app.use(express.json());
 
-mongoose.connect('mongodb://127.0.0.1:27017/StudentDB')
+mongoose.connect(process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/StudentDB')
   .then(() => console.log('MongoDB Connected'))
   .catch(err => console.log(err));
 
@@ -46,7 +46,7 @@ app.get('/students/:id', async (req, res) => {
 app.put('/students/:id', async (req, res) => {
   try {
     const student = await Student.findByIdAndUpdate(
-      req.params.id, req.body, { new: true, runValidators: true }
+      req.params.id, req.body, { returnDocument: 'after', runValidators: true }
     );
     if (!student) return res.status(404).json({ message: 'Student not found' });
     res.json(student);
