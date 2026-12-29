@@ -31,7 +31,7 @@ app.post("/api/products", (req, res) => {
   const products = JSON.parse(data);
 
   const newProduct = {
-    id: products.length + 1,
+    id: Math.max(0, ...products.map((p) => p.id)) + 1,
     name: req.body.name,
     price: req.body.price,
     category: req.body.category,
